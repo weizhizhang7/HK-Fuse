@@ -1,6 +1,7 @@
 # HK-Fuse
 
 **📄 Paper:** [HK-Fuse (MICCAI 2026)](https://papers.miccai.org/miccai-2026/paper/5288_paper.pdf)
+**📦 Pretrained Weights:** [HKFuse_BraTS2023.pth (v1.0)](https://github.com/weizhizhang7/HK-Fuse/releases/tag/v1.0)
 
 HK-Fuse is an incomplete-modality brain tumor segmentation framework for multi-modal MRI. The model uses modality-specific encoders, intra-modal transformer attention, HK-Block based cross-modal fusion, KVR-based key-voxel skip fusion, and bottleneck inter-transformer refinement.
 
